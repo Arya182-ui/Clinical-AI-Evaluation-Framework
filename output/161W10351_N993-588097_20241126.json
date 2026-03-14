@@ -1,0 +1,32 @@
+{
+  "file_name": "161W10351_N993-588097_20241126.json",
+  "entity_type_error_rate": {
+    "MEDICINE": 0.366,
+    "PROBLEM": 0.311,
+    "PROCEDURE": 0.853,
+    "TEST": 0.058,
+    "VITAL_NAME": 0.213,
+    "IMMUNIZATION": 0.0,
+    "MEDICAL_DEVICE": 1.0,
+    "MENTAL_STATUS": 0.692,
+    "SDOH": 1.0,
+    "SOCIAL_HISTORY": 0.167
+  },
+  "assertion_error_rate": {
+    "POSITIVE": 0.228,
+    "NEGATIVE": 0.183,
+    "UNCERTAIN": 0.739
+  },
+  "temporality_error_rate": {
+    "CURRENT": 0.167,
+    "CLINICAL_HISTORY": 0.821,
+    "UPCOMING": 0.855,
+    "UNCERTAIN": 1.0
+  },
+  "subject_error_rate": {
+    "PATIENT": 0.095,
+    "FAMILY_MEMBER": 0.0
+  },
+  "event_date_accuracy": 0.665,
+  "attribute_completeness": 0.999
+}

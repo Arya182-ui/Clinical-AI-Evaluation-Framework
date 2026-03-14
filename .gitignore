@@ -1,1 +1,27 @@
-.env*
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Environment Variables (IMPORTANT: Do not push secrets)
+.env
+.env.local
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Dataset (Standard practice is to not commit large datasets)
+test_data/
+
+# OS specific
+.DS_Store
+Thumbs.db
